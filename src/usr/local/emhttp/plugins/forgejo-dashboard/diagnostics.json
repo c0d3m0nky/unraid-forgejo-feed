@@ -1,0 +1,7 @@
+{
+    "title": "Forgejo Dashboard",
+    "files": [
+        "/var/log/forgjo-dashboard*"
+    ],
+    "system_diagnostics": true
+}

@@ -1,5 +1,5 @@
 Menu="Utilities"
-Title="My New Plugin"
+Title="Forgjo Dashboard"
 Icon="fa-question"
 ---
 <?php
